@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/forum-welcome)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Events` `Forum` `Threads` `threadCreate` `Bot` `Code`
 
 ## 🚀 Setup
